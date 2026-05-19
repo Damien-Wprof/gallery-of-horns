@@ -1,6 +1,6 @@
 import HornedBeast from './HornedBeast'
 
-function Gallery(props) {
+export default function Gallery(props) {
   return(
    <>
     <HornedBeast 
